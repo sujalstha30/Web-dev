@@ -1,0 +1,22 @@
+:root{
+    --color-beige: #FBEBDA;
+    --color-pink:#F8BED7;
+    --color-purple:#774D78;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ h2 {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: bold;
+            color: forestgreen;
+            font-size: 15px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 12px;
+            background-color: var(--color-beige);
+        }
