@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ABOUT ME</title>
     <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="icon" href="./images/image.png" type="image/x-icon">
     <style> 
         body{
             background-color: var(--color-beige);
@@ -23,7 +24,7 @@
         }
         ol li::first-letter{
             text-transform: uppercase;
-            color: lightblue;
+            color: red;
             font-size: 2rem;
         }
         ul{
@@ -32,8 +33,29 @@
         ol{
             padding-left: 40px;
         }
+        table{
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+        table, th, tr, td{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        th, td{ 
+            padding: 5px;
+        }
+        th{
+            background-color: green;
+            color: white;
+        }
+        td{
+            text-align: center;
+        }
     </style>
 <body>
+    <nav>
+        <a style="text-decoration: none;" href="./index.html" title="HomePage"> HomePage </a>
+    </nav>
     <h1> About Me </h1> <br>
     <h2> My Hobbies</h2> <br>
     <ul>
@@ -45,6 +67,66 @@
     <ol>
         <li> Lionel Messi </li>
     </ol>
+
+    <button> Click </button> <br>
+    <table> 
+        <tr>
+            <th rowspan="2"> SN </th>
+            <th colspan="2"> Name </th>
+            <th rowspan="2"> Roll no</th>
+        </tr>
+        <tr>
+            <th>first name</th>
+            <th>last name</th>
+        </tr>
+        <tr>
+            <td> 1 </td>
+            <td> Apple </td>
+            <td>Banana</td>
+            <td> 10 </td>
+        </tr>
+    </table>
+
+    <table>
+        <tr>
+            <th>Sunday</th>
+            <td>1</td>
+        </tr>
+
+        <tr>
+            <th>Monday</th>
+            <td>2</td>
+        </tr>
+
+        <tr>
+            <th>Tuesday</th>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <th>Wednesday</th>
+            <td>4</td>
+        </tr>
+
+        <tr>
+            <th>thursday</th>
+            <td>5</td>
+        </tr>
+
+        <tr>
+            <th>friday</th>
+            <td>6</td>
+        </tr>
+
+        <tr>
+            <th>Saturday</th>
+            <td>7</td>
+        </tr>
+
+
+    </table>
+
+
 </body>
 
 </head>
