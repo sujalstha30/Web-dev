@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,20 +8,31 @@
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #FBEBDA;
+            background-color:beige ;
             padding: 20px;
         }
 
         h1 {
-            color: #774D78;
+            color: brown;
+            font-family: cursive;
         }
 
-        table, th, tr, td {
+        h2 {
+            color: deeppink;
+            font-family: monospace;
+            font-size: 25px;
+        }
+
+        table,
+        th,
+        tr,
+        td {
             border: 1px solid black;
             border-collapse: collapse;
         }
 
-        th, td {
+        th,
+        td {
             padding: 5px;
         }
 
@@ -36,34 +48,45 @@
             font-size: 15px;
         }
 
-    
-        .h-christmas-eve {
-            background-color: gold;
-            color: #8b6500;
+
+        .christmas-eve {
+            background-color: chocolate;
+            color: white;
             font-weight: bolder;
         }
 
-        .h-christmas {
+        .christmas {
             background-color: red;
             color: white;
             font-weight: bolder;
         }
 
-        .h-newyear {
+        .newyear {
             background-color: purple;
             color: white;
             font-weight: bolder;
         }
 
+        .saturday {
+            color: red;
+            font-weight: bold;
+            font-family: cursive;
+        }
+
         .name {
             display: block;
-            font-size: 9px;
+            font-size: 10px;
             font-weight: normal;
             color: inherit;
         }
     </style>
 </head>
+
 <body>
+    <nav>
+        <a style="text-decoration: none;" href="./index.html" title="HomePage"> HomePage </a> &nbsp;
+        <a style="text-decoration: none;" href="./about-me.html" title="About me"> About me</a>
+    </nav>
 
     <h1> December Calendar </h1>
     <h2> December 2026 </h2>
@@ -86,7 +109,7 @@
             <td>2</td>
             <td>3</td>
             <td>4</td>
-            <td>5</td>
+            <td class="saturday">5</td>
         </tr>
 
         <tr>
@@ -96,7 +119,7 @@
             <td>9</td>
             <td>10</td>
             <td>11</td>
-            <td>12</td>
+            <td class="saturday">12</td>
         </tr>
 
         <tr>
@@ -106,7 +129,7 @@
             <td>16</td>
             <td>17</td>
             <td>18</td>
-            <td>19</td>
+            <td class="saturday">19</td>
         </tr>
 
         <tr>
@@ -114,9 +137,11 @@
             <td>21</td>
             <td>22</td>
             <td>23</td>
-            <td class="h-christmas-eve">24<span class="name">Christmas Eve</span></td>
-            <td class="h-christmas">25<span class="name">Christmas Day</span></td>
-            <td>26</td>
+            <td class="christmas-eve">24<div class="name">Christmas Eve</div>
+            </td>
+            <td class="christmas">25<div class="name">Christmas Day</div>
+            </td>
+            <td class="saturday">26</td>
         </tr>
 
         <tr>
@@ -124,11 +149,13 @@
             <td>28</td>
             <td>29</td>
             <td>30</td>
-            <td class="h-newyear">31<span class="name">New Year's Eve</span></td>
+            <td class="newyear">31<div class="name">New Year's Eve</div>
+            </td>
             <td></td>
             <td></td>
         </tr>
     </table>
 
 </body>
+
 </html>
