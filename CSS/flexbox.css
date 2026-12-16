@@ -22,13 +22,15 @@
     flex-wrap: wrap;
 }
 
-.alpha-container{
+.alpha-container,
+.beta-container {
     display: flex;
     gap: 30px;
-    margin-top:200px;
+    margin-top: 200px;
 }
 
-.alpha-box{
+.alpha-box,
+.beta-box {
     display: flex;
     background-color: blue;
     height: 100px;
@@ -38,4 +40,14 @@
     justify-content: center;
     align-items: center;
     color: white;
+}
+
+.beta-container {
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.beta-box {
+    flex-grow: 0;
 }
