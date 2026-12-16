@@ -118,22 +118,74 @@
         .GOAT a:hover {
             text-decoration: underline;
         }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin: 30px auto;
+            max-width: 800px;
+        }
+
+        .gallery-item {
+            width: 220px;
+            border: 1px solid black;
+            background-color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        h2 {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: var(--color-red);
+            font-size: 18px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border: 1px solid black;
+            background-color: white;
+            transition: opacity 0.2s;
+        }
+
+        .gallery img:hover {
+            opacity: 0.7;
+        }
     </style>
 </head>
 
 <body>
 
     <header>
-    <a class="logo" href="./index.html" target="_blank" title="HomePage">
-        <img src="./images/Screenshot 2026-12-13 182342.png" alt="My logo" height="40">
-    </a>
+        <a class="logo" href="./index.html" target="_blank" title="HomePage">
+            <img src="./images/Screenshot 2026-12-13 182342.png" alt="My logo" height="40">
+        </a>
 
-    <nav>
-        <a class="home" href="./index.html" target="_blank" title="HomePage"> Home </a>
-        <a href="./about-me.html" target="_blank" title="About Me"> About Me </a>
-        <a href="./december_calendar.html" target="_blank" title="December-calendar"> December Calendar</a>
-    </nav>
-</header>
+        <nav>
+            <a class="home" href="./index.html" target="_blank" title="HomePage"> Home </a>
+            <a href="./about-me.html" target="_blank" title="About Me"> About Me </a>
+            <a href="./december_calendar.html" target="_blank" title="December-calendar"> December Calendar</a>
+        </nav>
+    </header>
 
 
 
@@ -144,6 +196,16 @@
                 <span> Lionel Messi </span>
             </a>
         </p>
+    </div>
+
+    <h2> Gallery </h2>
+
+    <div class="gallery">
+        <img src="./images/messi1.jpg" alt="Photo 1">
+        <img src="./images/messi2.avif" alt="Photo 2">
+        <img src="./images/messi3.jpg" alt="Photo 3">
+        <img src="./images/messi4.jpg" alt="Photo 4">
+        <img src="./images/messi5.jpg" alt="Photo 5">
     </div>
 
 
@@ -189,11 +251,14 @@
         <nav>
             <a class="active" href="./index.html" title="HomePage"> Home </a>
             <a href="./about-me.html" title="About Me"> About Me </a>
-            <a href="mailto:sujal.stha2007@gmail.com" title="Contact Me"> Contact Me </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sujal.stha2007@gmail.com&su=Hello&body=Hi%20there"
+                target="_blank" title="Contact Me"> Contact Me </a>
         </nav>
 
         <p class="copyright"> &copy; 2026 MySite. All rights reserved. </p>
     </footer>
+
+
 
 </body>
 
